@@ -1,0 +1,13 @@
+{
+  "name": "velkar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VELKAR — VOID CURVE Streetwear Platform",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "db:init": "cd backend && node db/init.js",
+    "build:frontend": "cd frontend && npm run build"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "name": "velkar-frontend",
+  "buildCommand": "cd frontend && npm install && npm run build",
+  "outputDirectory": "frontend/.next",
+  "framework": "nextjs",
+  "rootDirectory": "frontend",
+  "env": {
+    "NEXT_PUBLIC_API_URL": "@velkar-api-url"
+  }
+}
